@@ -16,13 +16,34 @@
       "title": "ShanSan",
       "feedUrl": "https://shansan.top/rss2.xml",
       "siteUrl": "https://shansan.top/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://shansan.top/2026/11/22/controlled-concurrency-testing-deep-dive/",
+          "author": null,
+          "description": "从余额超扣和缓存失效看懂 PCT、URW、DPOR 与 Go synctest，再用 ConDpor、Tamias 和 REINS 解释如何联合探索输入与调度、控制多进程服务、验证 AI 提出的交错。",
+          "link": "https://shansan.top/2026/11/22/controlled-concurrency-testing-deep-dive/",
+          "publishedOn": "2026-11-22T22:45:00.000Z",
+          "wordCount": 6760,
+          "title": "可控并发测试实战指南：告别偶发 Flaky，像导演一样精准抓出深层竞态 Bug",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "阮一峰的网络日志",
       "feedUrl": "https://www.ruanyifeng.com/blog/atom.xml",
       "siteUrl": "http://www.ruanyifeng.com/blog/",
       "articles": [
+        {
+          "id": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+          "author": null,
+          "description": "这里记录每周值得分享的科技内容，周五发布。...",
+          "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+          "publishedOn": "2026-11-27T00:10:30.000Z",
+          "wordCount": null,
+          "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+          "imageUrl": null
+        },
         {
           "id": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
           "author": null,
@@ -51,16 +72,6 @@
           "publishedOn": "2026-11-05T23:43:55.000Z",
           "wordCount": null,
           "title": "科技爱好者周刊（第 418 期）：如果科技停止在21世纪初",
-          "imageUrl": null
-        },
-        {
-          "id": "http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html",
-          "author": null,
-          "description": "这里记录每周值得分享的科技内容，周五发布。...",
-          "link": "http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html",
-          "publishedOn": "2026-10-30T00:13:03.000Z",
-          "wordCount": null,
-          "title": "科技爱好者周刊（第 417 期）：不要让 AI 代表你",
           "imageUrl": null
         }
       ]
