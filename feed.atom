@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MrGo123.github.io/rss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-01T13:11:37.254Z</updated>
+    <updated>2026-12-08T09:06:27.504Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://MrGo123.github.io/rss/index.html"/>
     <link rel="self" href="https://MrGo123.github.io/rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI]]></title>
+        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</id>
+        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html"/>
+        <updated>2026-12-04T00:08:05.000Z</updated>
+        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
+        <author>
+            <name>阮一峰的网络日志</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[科技爱好者周刊（第 421 期）：AI 的疯狂造富]]></title>
         <id>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html</id>
@@ -41,16 +51,6 @@
         <id>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html</id>
         <link href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html"/>
         <updated>2026-11-13T00:08:29.000Z</updated>
-        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
-        <author>
-            <name>阮一峰的网络日志</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[科技爱好者周刊（第 418 期）：如果科技停止在21世纪初]]></title>
-        <id>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html</id>
-        <link href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html"/>
-        <updated>2026-11-05T23:43:55.000Z</updated>
         <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
         <author>
             <name>阮一峰的网络日志</name>
